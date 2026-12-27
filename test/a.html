@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Loading…</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      font-family: system-ui, -apple-system, sans-serif;
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 1.5rem;
+      line-height: 1.6;
+      color: #222;
+    }
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1rem;
+      padding-bottom: 1rem;
+      border-bottom: 1px solid #e5e5e5;
+      margin-bottom: 2rem;
+    }
+    #site-title { margin: 0; font-size: 1.4rem; }
+    nav { display: flex; gap: .5rem; align-items: center; }
+    nav span { color: #555; cursor: pointer; }
+    nav span:hover { color: #000; }
+    button.lang {
+      cursor: pointer;
+      border: 1px solid #ccc;
+      background: #fff;
+      border-radius: 6px;
+      padding: .3rem .7rem;
+      font-size: .9rem;
+    }
+    button.lang:disabled {
+      background: #222;
+      color: #fff;
+      border-color: #222;
+      cursor: default;
+    }
+    .block { margin: 2rem 0; }
+    .block h2 { margin-top: 0; }
+    .hero { padding: 2rem; background: #f7f7f7; border-radius: 12px; }
+    .items {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 1rem;
+    }
+    .item {
+      padding: 1rem;
+      background: #f7f7f7;
+      border-radius: 10px;
+    }
+    .item h3 { margin: 0 0 .5rem; font-size: 1.1rem; }
+    .item p { margin: 0; color: #555; }
+    footer {
+      margin-top: 3rem;
+      padding-top: 1rem;
+      border-top: 1px solid #e5e5e5;
+      color: #888;
+      font-size: .9rem;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1 id="site-title"></h1>
+    <nav>
+      <span id="nav-home"></span>
+      <span id="nav-about"></span>
+      <button class="lang" data-lang="en">EN</button>
+      <button class="lang" data-lang="ru">RU</button>
+    </nav>
+  </header>
+
+  <main id="content"></main>
+
+  <footer id="footer"></footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
