@@ -1,0 +1,55 @@
+{
+  "defaultLang": "ru",
+  "en": {
+    "siteTitle": "My Site",
+    "nav": { "home": "Home", "about": "About" },
+    "footer": "Made with GitHub Pages",
+    "blocks": [
+      {
+        "type": "hero",
+        "heading": "Hello!",
+        "text": "This site is managed via a single JSON file."
+      },
+      {
+        "type": "features",
+        "heading": "Features",
+        "items": [
+          { "title": "Fast", "text": "Pure static site." },
+          { "title": "Editable", "text": "Change one JSON file." },
+          { "title": "Bilingual", "text": "EN / RU toggle included." }
+        ]
+      },
+      {
+        "type": "text",
+        "heading": "How to edit",
+        "text": "Send a PUT request to GitHub Contents API to update content.json."
+      }
+    ]
+  },
+  "ru": {
+    "siteTitle": "Мой сайт",
+    "nav": { "home": "Главная", "about": "О сайте" },
+    "footer": "Сделано на GitHub Pages",
+    "blocks": [
+      {
+        "type": "hero",
+        "heading": "Привет!",
+        "text": "Этот сайт управляется одним JSON-файлом."
+      },
+      {
+        "type": "features",
+        "heading": "Возможности",
+        "items": [
+          { "title": "Быстро", "text": "Чистая статика." },
+          { "title": "Редактируемо", "text": "Меняешь один JSON-файл." },
+          { "title": "Два языка", "text": "Переключатель EN / RU." }
+        ]
+      },
+      {
+        "type": "text",
+        "heading": "Как редактировать",
+        "text": "Отправь PUT-запрос в GitHub Contents API, чтобы обновить content.json."
+      }
+    ]
+  }
+}
